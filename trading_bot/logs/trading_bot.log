@@ -1,0 +1,28 @@
+2026-03-14 17:35:13,597 - trading_bot - INFO - Initialized BinanceFutureClient targeting https://testnet.binancefuture.com
+2026-03-14 17:35:13,598 - trading_bot - INFO - Attempt 1/3 to place MARKET order...
+2026-03-14 17:35:13,638 - trading_bot - INFO - Submitting MARKET BUY order for 0.1 BTCUSDT
+2026-03-14 17:35:13,638 - trading_bot - DEBUG - POST https://testnet.binancefuture.com/fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+2026-03-14 17:35:14,796 - trading_bot - ERROR - HTTPError hitting /fapi/v1/order: Binance Error -2014: API-key format invalid.
+2026-03-14 17:35:14,797 - trading_bot - ERROR - Failed to place order (attempt 1): Binance Error -2014: API-key format invalid.
+2026-03-14 17:35:14,797 - trading_bot - ERROR - Non-retriable API Error encountered, halting retries.
+2026-03-14 17:35:15,422 - trading_bot - INFO - Initialized BinanceFutureClient targeting https://testnet.binancefuture.com
+2026-03-14 17:35:15,422 - trading_bot - INFO - Attempt 1/3 to place LIMIT order...
+2026-03-14 17:35:15,422 - trading_bot - INFO - Submitting LIMIT SELL order for 0.5 ETHUSDT
+2026-03-14 17:35:15,423 - trading_bot - DEBUG - POST https://testnet.binancefuture.com/fapi/v1/order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'timeInForce': 'GTC', 'price': 3000.0}
+2026-03-14 17:35:16,619 - trading_bot - ERROR - HTTPError hitting /fapi/v1/order: Binance Error -2014: API-key format invalid.
+2026-03-14 17:35:16,620 - trading_bot - ERROR - Failed to place order (attempt 1): Binance Error -2014: API-key format invalid.
+2026-03-14 17:35:16,620 - trading_bot - ERROR - Non-retriable API Error encountered, halting retries.
+2026-03-14 17:38:06,195 - trading_bot - INFO - Initialized BinanceFutureClient targeting https://testnet.binancefuture.com
+2026-03-14 17:38:06,196 - trading_bot - INFO - Attempt 1/3 to place MARKET order...
+2026-03-14 17:38:06,196 - trading_bot - INFO - Submitting MARKET BUY order for 0.1 BTCUSDT
+2026-03-14 17:38:06,197 - trading_bot - DEBUG - POST https://testnet.binancefuture.com/fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+2026-03-14 17:38:07,395 - trading_bot - ERROR - HTTPError hitting /fapi/v1/order: Binance Error -2014: API-key format invalid.
+2026-03-14 17:38:07,396 - trading_bot - ERROR - Failed to place order (attempt 1): Binance Error -2014: API-key format invalid.
+2026-03-14 17:38:07,398 - trading_bot - ERROR - Non-retriable API Error encountered, halting retries.
+2026-03-14 17:41:33,388 - trading_bot - INFO - Initialized BinanceFutureClient targeting https://testnet.binancefuture.com
+2026-03-14 17:41:33,389 - trading_bot - INFO - Attempt 1/3 to place LIMIT order...
+2026-03-14 17:41:33,389 - trading_bot - INFO - Submitting LIMIT SELL order for 0.5 ETHUSDT
+2026-03-14 17:41:33,390 - trading_bot - DEBUG - POST https://testnet.binancefuture.com/fapi/v1/order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'timeInForce': 'GTC', 'price': 3000.0}
+2026-03-14 17:41:34,236 - trading_bot - ERROR - HTTPError hitting /fapi/v1/order: Binance Error -2014: API-key format invalid.
+2026-03-14 17:41:34,237 - trading_bot - ERROR - Failed to place order (attempt 1): Binance Error -2014: API-key format invalid.
+2026-03-14 17:41:34,239 - trading_bot - ERROR - Non-retriable API Error encountered, halting retries.
